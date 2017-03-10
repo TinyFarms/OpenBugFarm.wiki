@@ -11,7 +11,7 @@ Date (dd-mm-yyyy)|Price (USD)|Price 100g/USD (EUR)|Supplier|Reported By|City|Cou
 -----------------|-----------|--------------------|--------|-----------|----|-------|-----|
 29-01-2014|$7 for 1000|/|Unknown|m005kennedy|||From forum http://forum.openbugfarm.com/index.php?p=/discussion/50/retail-price-of-insect
 07-02-2014|€6 for 100 grams|$1.77 (€1.41)|[Ornimundo](http://www.ornimundo.com/)|Allan|Porto|Portugal
-08-02-2014|$6.99 for 1000(large)|/|[Rainbow Mealworms](http://www.rainbowmealworms.com)|Andrew|Compton, California|USA
+08-02-2014|$6.99 for 1000(large)|/|[Rainbow Mealworms](http://www.rainbowmealworms.com)|Andrew|Compton, California|USA|See price breakdown below
 08-02-2014|$9.50 for 1000(large)|/|[Fluker Farms](http://www.flukerfarms.com)|Andrew|unknown, Louisiana|USA
 08-02-2014|$22.50 for 1000(large)|/|[Speedy Worms](http://shop.speedyworm.com/)|Andrew|Alexandria, Minnesota|USA|free shipping
 09-02-2014|€1.41 for 100 grams|$1.77(€1.41)|[kreca](http://www.kreca.eu/)|Allan|Ermelo|The Netherlands|The price does not include shipping
@@ -20,6 +20,27 @@ Date (dd-mm-yyyy)|Price (USD)|Price 100g/USD (EUR)|Supplier|Reported By|City|Cou
 07-07-2014|AUD 21.00 for 2$g|/|Bugs'N'Things (brand) at Pet Magic|calytrix-wa|Perth|Australia
 15-09-2014|EUR 3 for 100 grams|$2.40 (€3)|feeders.gr| Greece
 22-11-2014|$3.99 for 100 count|/|Vita-bugs|Jo|Petco State College, PA| USA
+
+***
+
+
+### [Rainbow Mealworms](http://www.rainbowmealworms.net) (live) Price Breakdown
+Quantity|Price (USD)|Price per worm|Notes
+----------|-----------|----------|-------------
+500|3.99|.0079|
+1000|6.99|.0069|
+2000|10.00|.0050|Best buy if you're looking for a small amount
+3000|14.25|.0047|
+5000|20.00|.0040|Best buy if you're looking for a mid-size amount
+7000|28.00|.0038|
+8000|32.00|.0040|This quantity doesn't follow the 'more for less' algorithm
+10,000|37.00|.0037|
+15,000|55.50|.0037|
+20,000|74.00|.0037|
+30,000|111.00|.0037|
+40,000|144.00|.0036|
+100,000|340.00|.0034|
+From what I've researched, [Rainbow Meamworms](http://www.rainbowmealworms.net) seem to have the cheapest pre-shipping prices on the internet. This information is good for anyone looking to sell mealworms at a comparable rate. -[Moofisilla](http://www.openbugfarm.com/forum.html#/profile/2870/Moofisilla)
 
 ***
 
