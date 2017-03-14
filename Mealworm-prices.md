@@ -25,21 +25,21 @@ Date (dd-mm-yyyy)|Price (USD)|Price 100g/USD (EUR)|Supplier|Reported By|City|Cou
 
 
 ### [Rainbow Mealworms](http://www.rainbowmealworms.net) (live) Price Breakdown
-Quantity|Price (USD)|Price per worm|Notes
-----------|-----------|----------|-------------
-500|3.99|.0079|
-1000|6.99|.0069|
-2000|10.00|.0050|Best buy if you're looking for a small amount
-3000|14.25|.0047|
-5000|20.00|.0040|Best buy if you're looking for a mid-size amount
-7000|28.00|.0038|
-8000|32.00|.0040|This quantity doesn't follow the 'more for less' algorithm
-10,000|37.00|.0037|
-15,000|55.50|.0037|
-20,000|74.00|.0037|
-30,000|111.00|.0037|
-40,000|144.00|.0036|
-100,000|340.00|.0034|
+Quantity|Price (USD)|Price per worm|Shipping (CA to FL)|Price per worm with Shipping|Notes
+--------|-----------|--------------|-------------------|----------------------------|-----
+500|3.99|.0079|6.95|.0219
+1000|6.99|.0069|6.95|.0139
+2000|10.00|.0050|6.95|.0085|For small orders, this is the best deal
+3000|14.25|.0047|8.99|.0077
+5000|20.00|.0040|10.44|.0061|For medium orders, this is the best deal
+7000|28.00|.0038|14.03|.0060
+8000|32.00|.0040|14.92|.0059|This quantity doesn't follow the 'more for less' algorithm
+10,000|37.00|.0037|16.58|.0054
+15,000|55.50|.0037|24.72|.0053
+20,000|74.00|.0037|34.06|.0054
+30,000|111.00|.0037|49.60|.0053
+40,000|144.00|.0036|69.40|.0053
+100,000|340.00|.0034|173.28|.0051
 From what I've researched, [Rainbow Meamworms](http://www.rainbowmealworms.net) seem to have the cheapest pre-shipping prices on the internet. This information is good for anyone looking to sell mealworms at a comparable rate. -[Moofisilla](http://www.openbugfarm.com/forum.html#/profile/2870/Moofisilla)
 
 ***
