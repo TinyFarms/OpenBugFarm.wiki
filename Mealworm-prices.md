@@ -33,13 +33,14 @@ Quantity|Price (USD)|Price per worm|Shipping (CA to FL)|Price per worm with Ship
 3000|14.25|.0047|8.99|.0077
 5000|20.00|.0040|10.44|.0061|For medium orders, this is the best deal
 7000|28.00|.0038|14.03|.0060
-8000|32.00|.0040|14.92|.0059|This quantity doesn't follow the 'more for less' algorithm
+8000|32.00|.0040|14.92|.0059
 10,000|37.00|.0037|16.58|.0054
 15,000|55.50|.0037|24.72|.0053
 20,000|74.00|.0037|34.06|.0054
 30,000|111.00|.0037|49.60|.0053
 40,000|144.00|.0036|69.40|.0053
 100,000|340.00|.0034|173.28|.0051
+
 From what I've researched, [Rainbow Meamworms](http://www.rainbowmealworms.net) seem to have the cheapest pre-shipping prices on the internet. This information is good for anyone looking to sell mealworms at a comparable rate. -[Moofisilla](http://www.openbugfarm.com/forum.html#/profile/2870/Moofisilla)
 
 ***
