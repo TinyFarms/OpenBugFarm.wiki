@@ -25,7 +25,7 @@ Date (dd-mm-yyyy)|Price (USD)|Price 100g/USD (EUR)|Supplier|Reported By|City|Cou
 
 
 ### [Rainbow Mealworms](http://www.rainbowmealworms.net) (live) Price Breakdown
-Quantity|Price (USD)|Price per worm|Shipping (CA to FL)|Price per worm with Shipping|Notes
+Quantity|Price (USD)|Price per worm|Additional Shipping Cost (CA to FL)|Price per worm with Shipping|Notes
 --------|-----------|--------------|-------------------|----------------------------|-----
 500|3.99|.0079|6.95|.0219
 1000|6.99|.0069|6.95|.0139
