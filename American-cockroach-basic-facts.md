@@ -3,23 +3,25 @@ _[[Home]] **/** [[Insect Species Guides]]_ **/** _[[Cockroach]]_ **/** _[[Americ
 
 ## **Life cycle**
 
--
+-American cockroaches have three developmental stages: egg, nymph, and adult. Females produce an egg case (ootheca) which protrudes from the tip of the abdomen.
 -
 -
 * **Eggs**
 
--
+- On average, females produce 9–10 oothecae, although they can sometimes produce as many as 90. The cockroach is paurometabolous. After about two days, the egg cases are placed on a surface in a safe location. Egg cases are about 0.9 cm (0.35 in) long, brown, and purse-shaped.
 -
 -
 
 * **Nymph**
 
--
+- Immature cockroaches emerge from egg cases in 6–8 weeks and require 6–12 months to mature. After hatching, the nymphs feed and undergo a series of 13 moultings (or ecdysis).
 -
 -
 
 * **Adult**
 
+- Adult cockroaches can live up to an additional year, during which females produce an average of 150 young.
 -
 -
--
+
+[American cockroach - Wikipedia](https://en.wikipedia.org/wiki/American_cockroach#Lifecycle)
