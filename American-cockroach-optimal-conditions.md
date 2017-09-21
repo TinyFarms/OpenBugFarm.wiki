@@ -10,7 +10,7 @@ _[[Home]] **/** [[Insect Species Guides]]_ **/** _[[Cockroach]]_ **/** _[[Americ
 
 Minimum: -
 
-Optimal: -
+Optimal: - 29 °C (84 °F)
 
 Maximum: -
 
