@@ -3,12 +3,13 @@ _[[Home]] **/** [[Insect Species Guides]]_ **/** _[[Cockroach]]_ **/** _[[Americ
 
 ## **Life cycle**
 
-- American cockroaches have three developmental stages: egg, nymph, and adult. Females produce an egg case (ootheca) which protrudes from the tip of the abdomen.
+- American cockroaches have three developmental stages: egg, nymph, and adult. 
+- Females produce an egg case (ootheca) which protrudes from the tip of the abdomen.
+- The cockroach is paurometabolous. Paurometabolism refers to insects whose nymphs occupy the same environment as the adults.
 
 * **Eggs**
 
 - On average, females produce 9–10 oothecae, although they can sometimes produce as many as 90. 
-- The cockroach is paurometabolous. 
 - After about two days, the egg cases are placed on a surface in a safe location. Egg cases are about 0.9 cm (0.35 in) long, brown, and purse-shaped.
 
 * **Nymph**
