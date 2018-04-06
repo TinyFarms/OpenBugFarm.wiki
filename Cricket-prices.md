@@ -7,6 +7,8 @@ Date (dd-mm-yyyy)|Price (USD)|Price 100g/USD (EUR)|Supplier|Reported By|City|Cou
 -----------------|-----------|--------------------|--------|-----------|----|-------|-----|
 09-02-2014|€15|$18,80 (€15)|[kreca](http://www.kreca.eu/)|Allan|Ermelo|The Netherlands|Size 5 The price does not include shipping
 11-07-2014|AUD 7.95/box|/|Bugs'N'Things (brand) at Pet Magic|calytrix-wa|Perth|Australia|box contains 120 "tiny", 75 "small", 50 "medium" OR 30 "large".
+03-15-2018|MXN 1.00/unit|/|PetCo|calytrix-wa|San Luis Potosí|México|1 cricket per peso.
+
 
 
 ***
