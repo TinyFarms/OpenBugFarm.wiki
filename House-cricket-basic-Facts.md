@@ -6,7 +6,7 @@ The life cycle of the house cricket can be divided into 3 stages: egg, nymph and
 
 * **Eggs hatching:**
 
-At 30 ºC, the eggs hatch after 13 days and become nymphs (Clifford, 1977). However, the incutbation time depends on the conditions. 
+At 30 ºC, the eggs hatch after 13 days and become nymphs (Clifford, 1977). However, the incubation time depends on the conditions. 
 
 Clifford (1977) concludes in his research paper that: “Egg incubation time is unacceptably long at room temperature. Stone (1953) hatched eggs in 30 days at 27°C, Kemper (1937) gives an incubation time of 56-84 days at room temperature (unspecified), and  Busvine (1955) found that incubation duration was 46—51 days at 23°C. We find a consistent incubation period of 13 days at 30±0.5°C.”
 
